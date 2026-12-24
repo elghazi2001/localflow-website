@@ -39,11 +39,6 @@ document.addEventListener("DOMContentLoaded", function () {
     if (el) el.href = waURL;
   });
 
-  // 3. Dynamic Service Cards & Pricing Cards Render
-  if (typeof window.renderServicesAndPackages === "function") {
-    window.renderServicesAndPackages();
-  }
-
   // 4. Contact Form Initialization
   if (typeof window.initContactFormLogic === "function") {
     window.initContactFormLogic();

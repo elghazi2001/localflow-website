@@ -10,6 +10,7 @@ SmartRoutine-Studio/
 ├── mockup.html             # Placeholder for the future mockup generator
 ├── apps-script/            # Google Apps Script: Sheet log + HTML notification email
 ├── README.md               # Documentation & setup guide
+├── siti-web-pavia/, prenotazioni-online/, automazioni-ia/ # Service landing pages (header/footer copied from index.html)
 ├── sitemap.xml, robots.txt # SEO files
 ├── assets/
 │   ├── logo.svg            # Logo
@@ -20,7 +21,6 @@ SmartRoutine-Studio/
 │   └── style.css           # Design system, components, layout and responsive rules
 └── js/
     ├── config.js           # Central editable configuration object
-    ├── services.js         # Service list renderer
     ├── form.js             # Contact form validation & submission
     ├── demo.js             # Interactive booking demo
     ├── mockup.js           # Placeholder page script
